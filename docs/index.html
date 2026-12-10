@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#04061a">
-<meta name="built-at" content="Thu 10 Dec 2026, 11:30am">
+<meta name="built-at" content="Thu 10 Dec 2026, 12:35pm">
 <title>MTG sealed deals</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='.34' stop-color='%23000'/%3E%3Cstop offset='.4' stop-color='%23f4c24f'/%3E%3Cstop offset='1' stop-color='%23a58bff' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='15' fill='url(%23g)'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css?v=753928ed">
@@ -26,7 +26,7 @@
 <div class="mast-in">
 <p class="kicker">Sealed product scan</p>
 <h1>MTG sealed deals</h1>
-<p class="sub">Last scan <time datetime="2026-12-10T11:30+10:30">Thu 10 Dec 2026, 11:30am</time> Adelaide time</p>
+<p class="sub">Last scan <time datetime="2026-12-10T12:35+10:30">Thu 10 Dec 2026, 12:35pm</time> Adelaide time</p>
 <nav class="pills" aria-label="Pages"><a href="./" aria-current="page">Latest report</a><a href="archive/">Earlier reports</a><button type="button" class="pill-btn" id="rescan-btn" aria-controls="rescan" data-repo="alex-speed/mtg-deal-bot" data-workflow="mtg-deals.yml" data-ref="main" data-inputs="{&quot;dry_run&quot;:&quot;true&quot;,&quot;only_new&quot;:&quot;true&quot;}" data-expect="180"><span id="rescan-label">Re-scan now</span></button></nav>
 <section class="rescan" id="rescan" data-state="idle" aria-label="Re-scan" hidden>
 <div class="rs-head"><span class="rs-title" id="rs-title">Re-scan</span><span class="rs-time" id="rs-time"></span></div>
@@ -123,7 +123,7 @@
 <h3>Store check</h3>
 <div class="tablewrap"><table border="1" cellpadding="4" cellspacing="0" style="border-collapse:collapse"><tr><th>Store</th><th>Type</th><th>Collections read</th><th>Products read</th><th>Products kept</th></tr>
 <tr><td>Goldfields</td><td>Shopify</td><td>3 of 3</td><td>308</td><td>39</td></tr>
-<tr><td>Gameology</td><td>Shopify</td><td>6 of 6</td><td>811</td><td>350</td></tr>
+<tr><td>Gameology</td><td>Shopify</td><td>6 of 6</td><td>810</td><td>350</td></tr>
 <tr><td>Good Games</td><td>Shopify</td><td>4 of 4</td><td>954</td><td>43</td></tr>
 <tr><td>Behold Games</td><td>Shopify</td><td>2 of 3</td><td>168</td><td>90</td></tr>
 <tr><td>Games Empire</td><td>Shopify</td><td>1 of 3</td><td>294</td><td>177</td></tr>
@@ -160,7 +160,7 @@
 <tr><td>JToys</td><td>WooCommerce</td><td>0 of 2</td><td>0</td><td>0</td></tr>
 <tr><td>Mind Games</td><td>WooCommerce</td><td>2 of 2</td><td>27</td><td>10</td></tr>
 </table></div>
-<h3>Problems</h3><ul><li>Aussie Hobbies: readable, but it returned no products at all, so the collection name may be wrong or empty</li><li>JToys: no collection could be read (first error: magic the gathering: Expecting value: line 1 column 1 (char 0))</li></ul>
+<h3>Problems</h3><ul><li>Aussie Hobbies: readable, but it returned no products at all, so the collection name may be wrong or empty</li><li>JToys: no collection could be read (first error: magic the gathering: 403 Client Error: Forbidden for url: https://www.jtoys.com.au/wp-json/wc/store/v1/products?search=magic+the+gathering&amp;per_page=100&amp;page=1)</li></ul>
 <p>Matching products across stores by title is approximate. Check the item pages before buying, and add shipping to the price.</p>
 <!-- report:end -->
 </main>
