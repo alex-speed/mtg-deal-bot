@@ -349,14 +349,6 @@
    "store": "Goldfields",
    "title": "Magic MTG: Marvel Super Heroes - Beginner Box"
   },
-  "outlier|Goldfields|goldfieldsgames.com.au/products/magic-mtg-marvel-super-heroes-bundle": {
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-01",
-   "price": 60.0,
-   "reported": "2026-11-26",
-   "store": "Goldfields",
-   "title": "Magic MTG: Marvel Super Heroes - Bundle"
-  },
   "outlier|Goldfields|goldfieldsgames.com.au/products/magic-mtg-marvel-super-heroes-commander-deck": {
    "first_seen": "2026-11-26",
    "last_seen": "2026-12-06",
@@ -493,14 +485,6 @@
    "store": "Inngames",
    "title": "Marvel Super Heroes Scene Box - Villains Unleashed"
   },
-  "outlier|Inngames|inngames.com.au/products/secrets-of-strixhaven-codex-bundle": {
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-12-01",
-   "price": 179.95,
-   "reported": "2026-10-29",
-   "store": "Inngames",
-   "title": "Secrets of Strixhaven - Codex Bundle"
-  },
   "outlier|Inngames|inngames.com.au/products/star-trek-scene-box-enterprise-q": {
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
@@ -625,14 +609,6 @@
    "store": "Manamarket",
    "title": "Marvel Super Heroes - Play Booster Display Box"
   },
-  "outlier|Manamarket|manamarket.com.au/products/star-trek-prerelease-pack": {
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-01",
-   "price": 40.0,
-   "reported": "2026-11-21",
-   "store": "Manamarket",
-   "title": "Star Trek - Prerelease pack"
-  },
   "outlier|Manamarket|manamarket.com.au/products/the-hobbit-play-booster-display": {
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-11",
@@ -673,14 +649,6 @@
    "store": "Mint Collectables",
    "title": "Magic the Gathering Marvel Super Heroes Scene Box"
   },
-  "outlier|Pokebox|www.pokebox.com.au/products/magic-marvel-super-heroes-scene-box-pair": {
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-12-01",
-   "price": 64.99,
-   "reported": "2026-11-09",
-   "store": "Pokebox",
-   "title": "Magic Marvel Super Heroes - Scene Box (Pair)"
-  },
   "outlier|Pokebox|www.pokebox.com.au/products/magic-the-gathering-marvel-super-heroes-commander-wakanda-forever-deck": {
    "first_seen": "2026-11-09",
    "last_seen": "2026-12-08",
@@ -696,14 +664,6 @@
    "reported": "2026-11-09",
    "store": "Pokebox",
    "title": "Magic The Gathering | Marvel Super Heroes - Prerelease Kit"
-  },
-  "outlier|Pokebox|www.pokebox.com.au/products/magic-the-gathering-marvel-super-heroes-scene-box-heroes-united": {
-   "first_seen": "2026-11-09",
-   "last_seen": "2026-12-01",
-   "price": 34.99,
-   "reported": "2026-11-09",
-   "store": "Pokebox",
-   "title": "Magic The Gathering: Marvel Super Heroes - Scene Box (Heroes United)"
   },
   "outlier|Pokebox|www.pokebox.com.au/products/magic-the-gathering-marvel-super-heroes-scene-box-villains-unleashed": {
    "first_seen": "2026-11-09",
@@ -788,14 +748,6 @@
    "reported": "2026-11-28",
    "store": "Warhaus",
    "title": "Magic the Gathering Marvel Super Heroes Bundle"
-  },
-  "outlier|Warhaus|warhaus.com.au/products/magic-the-gathering-nauctis-the-sunken-realm-commander-deck-display": {
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-01",
-   "price": 249.99,
-   "reported": "2026-11-28",
-   "store": "Warhaus",
-   "title": "Magic: The Gathering – Nauctis: The Sunken Realm – Commander Deck Display (4 Decks)"
   },
   "outlier|Warhaus|warhaus.com.au/products/magic-the-gathering-secrets-of-strixhaven-commander-decks-5-decks-per-display": {
    "first_seen": "2026-11-07",
